@@ -1,0 +1,350 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+  color: #222;
+  line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+  width: 100%;
+  background: #1f2937;
+  color: white;
+  padding: 16px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.navbar h2 {
+  font-size: 22px;
+  margin-bottom: 0;
+}
+
+.navbar div {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-size: 15px;
+  padding: 8px 10px;
+  border-radius: 5px;
+}
+
+.navbar a:hover {
+  background: #374151;
+}
+
+/* Main layout */
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 35px auto;
+}
+
+.card,
+.form-card,
+.login-card {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+}
+
+.card h1,
+.form-card h1,
+.login-card h1 {
+  margin-bottom: 10px;
+  color: #111827;
+}
+
+.subtitle {
+  color: #555;
+  margin-bottom: 20px;
+}
+
+/* Login page */
+.login-container {
+  min-height: 100vh;
+  width: 90%;
+  max-width: 420px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-card {
+  width: 100%;
+}
+
+.hint {
+  margin-top: 18px;
+  font-size: 14px;
+  color: #555;
+}
+
+/* Forms */
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 15px;
+  outline: none;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #2563eb;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  background: #2563eb;
+  color: white;
+  border: none;
+  text-decoration: none;
+  padding: 11px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  margin-top: 5px;
+}
+
+.btn:hover {
+  background: #1d4ed8;
+}
+
+.secondary-btn {
+  background: #6b7280;
+  margin-left: 8px;
+}
+
+.secondary-btn:hover {
+  background: #4b5563;
+}
+
+.small-btn {
+  padding: 7px 10px;
+  font-size: 14px;
+  margin: 0;
+}
+
+.danger-btn {
+  background: #dc2626;
+}
+
+.danger-btn:hover {
+  background: #b91c1c;
+}
+
+/* Messages */
+.error-message {
+  background: #fee2e2;
+  color: #991b1b;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+}
+
+.success-message {
+  background: #dcfce7;
+  color: #166534;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+}
+
+/* Dashboard */
+.dashboard-actions {
+  margin-top: 20px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* Table */
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  margin-top: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  min-width: 750px;
+}
+
+thead {
+  background: #1f2937;
+  color: white;
+}
+
+th,
+td {
+  padding: 12px;
+  border: 1px solid #e5e7eb;
+  text-align: left;
+  font-size: 15px;
+}
+
+tbody tr:nth-child(even) {
+  background: #f9fafb;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.delete-form {
+  display: inline;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 15px 20px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .navbar h2 {
+    margin-bottom: 10px;
+    font-size: 20px;
+  }
+
+  .navbar div {
+    width: 100%;
+    gap: 8px;
+  }
+
+  .navbar a {
+    font-size: 14px;
+    padding: 7px 8px;
+  }
+
+  .container {
+    width: 94%;
+    margin: 25px auto;
+  }
+
+  .card,
+  .form-card,
+  .login-card {
+    padding: 22px;
+  }
+
+  .card h1,
+  .form-card h1,
+  .login-card h1 {
+    font-size: 26px;
+  }
+
+  .btn {
+    width: 100%;
+    text-align: center;
+    margin-top: 8px;
+  }
+
+  .secondary-btn {
+    margin-left: 0;
+  }
+
+  .dashboard-actions {
+    flex-direction: column;
+  }
+
+  .actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .small-btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .delete-form {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    font-size: 14px;
+  }
+
+  .navbar {
+    padding: 14px;
+  }
+
+  .navbar h2 {
+    font-size: 18px;
+  }
+
+  .navbar div {
+    flex-direction: column;
+  }
+
+  .navbar a {
+    width: 100%;
+    background: #374151;
+  }
+
+  .container {
+    width: 95%;
+    margin: 20px auto;
+  }
+
+  .card,
+  .form-card,
+  .login-card {
+    padding: 18px;
+  }
+
+  .card h1,
+  .form-card h1,
+  .login-card h1 {
+    font-size: 23px;
+  }
+
+  .form-group input,
+  .form-group textarea {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  th,
+  td {
+    font-size: 14px;
+    padding: 10px;
+  }
+}

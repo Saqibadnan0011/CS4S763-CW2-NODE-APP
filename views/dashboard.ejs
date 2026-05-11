@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <h2>Product Management App</h2>
+    <div>
+      <a href="/dashboard">Dashboard</a>
+      <a href="/products">Products</a>
+      <a href="/add-product">Add Product</a>
+      <a href="/logout">Logout</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="card">
+      <h1>Dashboard</h1>
+
+      <p class="subtitle">
+        Welcome, <strong><%= user.firstName %> <%= user.lastName %></strong>
+      </p>
+
+      <p>
+        This web application demonstrates authentication and CRUD operations using Node.js, Express, EJS and the dummyJSON API.
+      </p>
+
+      <div class="dashboard-actions">
+        <a href="/products" class="btn">View Products</a>
+        <a href="/add-product" class="btn">Add Product</a>
+      </div>
+    </div>
+  </main>
+
+</body>
+</html>

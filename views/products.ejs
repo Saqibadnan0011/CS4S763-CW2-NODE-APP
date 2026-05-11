@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <h2>Product Management App</h2>
+    <div>
+      <a href="/dashboard">Dashboard</a>
+      <a href="/products">Products</a>
+      <a href="/add-product">Add Product</a>
+      <a href="/logout">Logout</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="card">
+      <h1>Products</h1>
+      <p class="subtitle">Product data is fetched from the dummyJSON API.</p>
+
+      <% if (message) { %>
+        <p class="error-message"><%= message %></p>
+      <% } %>
+
+      <a href="/add-product" class="btn">Add New Product</a>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Title</th>
+              <th>Brand</th>
+              <th>Category</th>
+              <th>Price</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <% if (products.length > 0) { %>
+              <% products.forEach(function(product) { %>
+                <tr>
+                  <td><%= product.id %></td>
+                  <td><%= product.title %></td>
+                  <td><%= product.brand || "N/A" %></td>
+                  <td><%= product.category %></td>
+                  <td>$<%= product.price %></td>
+                  <td class="actions">
+                    <a href="/edit-product/<%= product.id %>" class="btn small-btn">Edit</a>
+
+                    <form action="/delete-product/<%= product.id %>" method="POST" class="delete-form">
+                      <button type="submit" class="btn small-btn danger-btn">Delete</button>
+                    </form>
+                  </td>
+                </tr>
+              <% }); %>
+            <% } else { %>
+              <tr>
+                <td colspan="6">No products found.</td>
+              </tr>
+            <% } %>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+</body>
+</html>
